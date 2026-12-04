@@ -175,8 +175,9 @@ aeroporto. Algumas escolhas existem por causa disso:
 - **Tudo em WebP.** Nenhum PNG de conteúdo — só o ícone do iOS e a imagem de Open Graph, que não
   são baixados na renderização da página.
 
-No PageSpeed de outubro de 2026 o site tirou 95 no celular e 100 no computador em desempenho, e
-100 em acessibilidade, práticas recomendadas e SEO.
+No PageSpeed de 04/12/2026 (5 execuções), o desempenho ficou entre 97 e 100 no celular (mediana
+100) e em 100 no computador em todas; acessibilidade, práticas recomendadas e SEO deram 100 em
+todas. A análise da raiz cai em `/en/`, porque o robô do PageSpeed manda `Accept-Language` em inglês.
 
 ## Domínio e hospedagem
 
